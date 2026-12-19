@@ -265,10 +265,11 @@
             </div>
           </div>
           <div class="report-table-wrap">
-            <table class="data-table">
-              <thead><tr><th>时间</th><th>点位</th><th>类型</th><th>有效人数</th><th>复核状态</th><th>备注</th></tr></thead>
+            <table class="data-table" id="report-table">
+              <thead><tr><th data-sort-key="stamp">时间</th><th data-sort-key="camera">点位</th><th data-sort-key="kind">类型</th><th data-sort-key="effective">有效人数</th><th data-sort-key="state">复核状态</th><th data-sort-key="note">备注</th></tr></thead>
               <tbody id="report-tbody"></tbody>
             </table>
+            <div class="table-pager" id="report-pager" hidden></div>
           </div>
         </div>
       </section>
